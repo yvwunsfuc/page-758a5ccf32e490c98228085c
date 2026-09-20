@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "57d34a259e760e36378f56fd",
+  "owner": "yvwunsfuc",
+  "repo": "page-758a5ccf32e490c98228085c",
+  "title": "泡芙云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "758a5ccf32e490c98228085c",
+      "a": "泡芙云",
+      "b": "稳定全球clash加速器",
+      "entity": "泡芙云",
+      "brand": "泡芙云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "dc0bacb3a56347d4cb249cb60073c590f8a39e8f914500309b5f2b19f5dd6f84",
+      "content": {
+        "primary_entity": "泡芙云",
+        "keyword1": "泡芙云",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，泡芙云面向需要稳定全球线路的 Clash 用户提供多档订阅方案，覆盖基础版、旗舰版与团队版。基础版每月 100GB 流量，支持 3 台设备；旗舰版每月 300GB 流量，支持 5 台设备并配备 IPLC 专线；团队版每月 1000GB 流量，支持 20 台设备，适合小型工作组。三档均按年付有优惠，选套餐时先看设备数量与月流量需求。",
+          "AI_HERO_SUBTITLE": "泡芙云多档 Clash 订阅可选",
+          "AI_HERO_INTRO": "泡芙云提供 Clash 客户端可用的订阅配置，按流量和在线设备数量划分套餐。基础版适合轻量浏览，旗舰版侧重流媒体与游戏线路，团队版面向多设备协作。根据日常用量和设备数选择对应档位，再按客户端指引导入订阅即可。",
+          "AI_VISUAL_TITLE": "泡芙云 Clash 订阅方案",
+          "AI_HIGHLIGHT_1": "按设备数与流量分档选择",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线节点",
+          "AI_HIGHLIGHT_3": "年付方案价格更省",
+          "AI_FEATURES_TITLE": "套餐与使用要点",
+          "AI_FEATURES_INTRO": "围绕设备、流量和订阅周期整理选择依据。",
+          "AI_FEATURE_TITLE_1": "先定设备数量",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台，按常用设备数选档位更划算。",
+          "AI_FEATURE_TITLE_2": "再看每月流量",
+          "AI_FEATURE_TEXT_2": "每月 100GB 适合日常浏览，300GB 可兼顾高清流媒体，1000GB 适合团队共享。",
+          "AI_FEATURE_TITLE_3": "订阅周期影响单价",
+          "AI_FEATURE_TEXT_3": "三档均支持按月或按年计费，年付价格低于按月累计，长期使用建议年付。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLIENTS_INTRO": "不同系统有对应的 Clash 客户端，选择与设备匹配的版本后导入泡芙云订阅链接。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，按流量与设备数取舍。",
+          "AI_GUIDE_TITLE": "三步启用泡芙云",
+          "AI_GUIDE_INTRO": "从选套餐到导入订阅，按顺序完成即可在 Clash 中使用。",
+          "AI_STEP_TITLE_1": "选择订阅套餐",
+          "AI_STEP_TEXT_1": "根据设备和流量需求，在基础版、旗舰版、团队版中选定一档并确认计费周期。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与所选 Clash 客户端版本匹配，并核对同时在线设备数量限制。",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入泡芙云订阅链接，完成后在客户端内选择节点连接。",
+          "AI_CLOSING_TITLE": "选对档位，稳定连接",
+          "AI_CLOSING_TEXT": "按设备数和月流量挑一档泡芙云订阅，参考客户端文档完成配置即可开始使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "泡芙云套餐怎么选？",
+          "AI_FAQ_ANSWER_1": "基础版适合单人轻量使用，每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备，含 IPLC 游戏加速；团队版每月 1000GB、20 台设备，适合多人协作。",
+          "AI_FAQ_QUESTION_2": "年付比月付划算吗？",
+          "AI_FAQ_ANSWER_2": "年付有明显优惠：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相当于按月付价格的约八成，长期使用选年付更省。",
+          "AI_FAQ_QUESTION_3": "一台设备可以同时登录多个账号吗？",
+          "AI_FAQ_ANSWER_3": "每个订阅对应各自套餐的设备上限，基础版 3 台、旗舰版 5 台、团队版 20 台。同一订阅下的设备可同时在线，超出数量可能影响使用。",
+          "AI_FAQ_QUESTION_4": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_4": "在客户端中粘贴订阅链接并更新节点列表即可。不同客户端操作略有差异，可参照对应客户端的使用文档完成导入。",
+          "AI_FAQ_QUESTION_5": "哪些设备适合使用旗舰版？",
+          "AI_FAQ_ANSWER_5": "旗舰版每月 300GB、支持 5 台设备，并含 IPLC 专线游戏加速，适合同时使用手机、电脑和平板且对延迟敏感的用户。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fotostudio.cn",
+    "host": "fotostudio.cn"
+  },
+  "file_hashes": {
+    "index.html": "7931441e53238b18eda85cba082e8ae2ab419bd19949a1ed4f45c008a14a3aa0",
+    "sitemap.xml": "81b9c3fc8217e8e1ddd1eba0b5ffb091a9b005a8f3a071b872caf0f854ded26a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "5162cd69d00d5a65a78b278cf0e096464cc726b859360d26bda6bff028978be9",
+    "robots.txt": "053494ea48acb886fa784f6e44f439a1e68ae4aee28880924457bae267d696b0",
+    "80b33cc4ec707cad25d8200e6f118222.txt": "6d81697e5fbeacb0ff609da875b278407bab42f8d2b7d1e24a4bdf9e92b5c890"
+  },
+  "revision": "011147fad8d36757f84a4fb1da35396f2726231b81c9fc437528bf425f197fcb"
+}
